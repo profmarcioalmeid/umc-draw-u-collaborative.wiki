@@ -1,6 +1,3 @@
-Welcome to the umc-draw-u-collaborative wiki!
- 
-
 **Quem pode participar do projeto?**
 
 Para participar desse projeto ativamente, você precisa ser aluno do curso do 6º semestre de sistemas de informação da UMC da disciplina de Implementação de Objetos distribuídos
