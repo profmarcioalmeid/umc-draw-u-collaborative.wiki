@@ -1,9 +1,3 @@
-**Quem pode participar do projeto?**
+umc-draw-u-collaborative
 
-Para participar desse projeto ativamente, você precisa ser aluno do curso do 6º semestre de sistemas de informação da UMC da disciplina de Implementação de Objetos distribuídos
-
-***
-
-**Mas se você não faz parte dessa equipe não fique triste!**
-
- Nada o impede de ter uma cópia do projeto e acompanhar sua evolução e futuramente poder contribuir com esse projeto.
+Projeto visa o desenvolvimento de um software que permite o desenho de figuras de forma colaborativa, ou seja, com a participação de várias pessoas no mesmo desenho. 
